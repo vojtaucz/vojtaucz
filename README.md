@@ -42,11 +42,11 @@
 ## 🗂️ Projects
 
 | | Category | What's inside |
-|:-:|---|---|
-| 🎮 | **[Unity / GameDev](https://github.com/vojtaucz/Unity-GameDev-Projects)** | Games and prototypes in Unity &amp; C# |
-| ☕ | **[Java](https://github.com/vojtaucz/Java-projects)** | Desktop apps and exercises in Java |
-| 🌐 | **[JavaScript &amp; Web](https://github.com/vojtaucz/javascript-web)** | Websites and web apps in Vue, Nuxt and Node |
-| 🧩 | **[Other](https://github.com/vojtaucz/Other-projects)** | Python scripts and experiments |
+|---|---|
+| **[Unity / GameDev](https://github.com/vojtaucz/Unity-GameDev-Projects)** | Games and prototypes in Unity &amp; C# |
+| **[Java](https://github.com/vojtaucz/Java-projects)** | Desktop apps and exercises in Java |
+| **[JavaScript &amp; Web](https://github.com/vojtaucz/javascript-web)** | Websites and web apps in Vue, Nuxt and Node |
+| **[Other](https://github.com/vojtaucz/Other-projects)** | Python scripts and experiments |
 
 ## 🤖 With and without AI
 
