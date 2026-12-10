@@ -48,9 +48,10 @@
 | **[JavaScript &amp; Web](https://github.com/vojtaucz/javascript-web)** | Websites and web apps in Vue, Nuxt and Node |
 | **[Other](https://github.com/vojtaucz/Other-projects)** | Python scripts and experiments |
 
+<!--
 ## 🤖 With and without AI
 
 **[Written by me](https://github.com/search?q=user%3Avojtaucz+topic%3Ahandwritten&type=repositories)**
 
 **[AI-engineered](https://github.com/search?q=user%3Avojtaucz+topic%3Aai-assisted&type=repositories)**
-
+-->
