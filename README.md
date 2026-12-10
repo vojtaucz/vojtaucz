@@ -51,5 +51,6 @@
 ## 🤖 With and without AI
 
 **[Written by me](https://github.com/search?q=user%3Avojtaucz+topic%3Ahandwritten&type=repositories)**
+
 **[AI-engineered](https://github.com/search?q=user%3Avojtaucz+topic%3Aai-assisted&type=repositories)**
 
