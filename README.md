@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vojtech 👋</h1>
+<h1 align="center">Hi, I'm Vojta 👋</h1>
 <p align="center">I make games in Unity and web apps with Vue &amp; Nuxt.</p>
 
 <p align="center">
