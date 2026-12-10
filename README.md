@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Vojta 👋</h1>
-<p align="center">I try to make everything...</p>
+<p align="center">Student from Czechia building web apps, desktop tools and games.</p>
 
 <p align="center">
   <a href="https://vojtechusela.xyz"><img src="https://img.shields.io/badge/Portfolio-vojtechusela.xyz-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
