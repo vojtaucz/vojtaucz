@@ -41,7 +41,7 @@
 
 ## 🗂️ Projects
 
-| | Category | What's inside |
+| Category | What's inside |
 |---|---|
 | **[Unity / GameDev](https://github.com/vojtaucz/Unity-GameDev-Projects)** | Games and prototypes in Unity &amp; C# |
 | **[Java](https://github.com/vojtaucz/Java-projects)** | Desktop apps and exercises in Java |
