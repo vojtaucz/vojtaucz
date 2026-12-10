@@ -8,7 +8,7 @@
 
 # 💻 Crosswalk:
 
-Unity / GameDev Projects (https://instagram.com/Vojtau_)
+Unity / GameDev Projects [(https://github.com/vojtaucz/Unity-GameDev-Projects)]
 
 Java Projects (https://instagram.com/Vojtau_)
 
