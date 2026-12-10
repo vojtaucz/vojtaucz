@@ -50,6 +50,6 @@
 
 ## 🤖 With and without AI
 
-| ✍️ [Written by me](https://github.com/search?q=user%3Avojtaucz+topic%3Ahandwritten&type=repositories) | 🤖 [Built with AI](https://github.com/search?q=user%3Avojtaucz+topic%3Aai-assisted&type=repositories) |
-|---|---|
-| Code I wrote myself | Projects where I used AI to write the code |
+**[Written by me](https://github.com/search?q=user%3Avojtaucz+topic%3Ahandwritten&type=repositories)**
+**[AI-engineered](https://github.com/search?q=user%3Avojtaucz+topic%3Aai-assisted&type=repositories)**
+
